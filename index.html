@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/0f080a801b.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="Header">
+        <div class="container">
+            <nav>
+                <img src="images/ian-logo.jpg" class="logo">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="Header-text">
+
+                <p>Software Engineer</p>
+                <h1>Hi, I'm <span>Ian Njenga</span><br>From Kenya</h1>
+            </div>
+
+        </div>
+
+
+    </div>
+
+    <!-- -------------------------about myself--------------- -->
+
+    <div class="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-first-side">
+                    <img src="images/Front dash.jpg">
+                </div>
+                 <div class="about-second-side">
+                    <h1 class="sub-title">About me</h1>
+                    <p class="message">
+                        I'm a software engineer with a passion for building clean, efficient, and scalable solutions. 
+                        I enjoy solving complex problems and turning ideas into working products through code. 
+                        With experience in [insert key languages, e.g., JavaScript, Python, or Java], 
+                        I’ve contributed to both front-end and back-end development, and I’m always eager to learn new technologies. 
+                        Whether collaborating in a team or working independently, 
+                        I focus on writing maintainable code and delivering high-quality results.
+                    </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('Education')">Education</p>
+                    </div>
+
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Software Engineer</span><br>Developing and Creating Softwares</li>
+                            <li><span>Software Development</span><br>Creating Softwares</li>
+                            <li><span>Software Maintainance</span><br>Maintaining and Upgrading Softwares</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2025 - Current</span><br></li>Software Engineering Training at Moringa School.
+                            <li><span>2020-2025</span><br>Safaricom Kenya System Maintainance</li>
+                            <li><span>2017-2020</span><br>Moi Forces Academy - Computer Packages</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="Education">
+                        <ul>
+                            <li><span>2025</span><br>Moringa School.</li>
+                            <li><span>2020</span><br>Strathmore University</li>
+                            <li><span>2017</span><br>Moi Forces Academy</li>
+                        </ul>
+                    </div>
+                 </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ------------------services---------------------- -->
+     <div class="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <h2>Web Design</h2>
+                    <p>Design and build tailored software solutions that meet your specific business needs, 
+                        from concept to deployment.</p>
+
+                        <a href="#">Learn More</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Software Design</h2>
+                    <p>Design and build tailored software solutions that meet your specific business needs, 
+                        from concept to deployment.</p>
+
+                        <a href="#">Learn More</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-thumbs-up"></i>
+                    <h2>Software Maintenance</h2>
+                    <p>Design and build tailored software solutions that meet your specific business needs, 
+                        from concept to deployment.</p>
+
+                        <a href="#">Learn More</a>
+                </div>
+            </div>
+        </div>
+     </div>
+
+     <!-- -----------portfolio------------- -->
+
+     <div class="portfolio">
+        <div class="container">
+             <h1 class="sub-title">My Work</h1>
+             <div class="work-list">
+                <div class="work">
+                    <img src="images/work.jpg">
+                    <div class="layer">
+                        <h3>Software Development</h3>
+                        <p>Software enables individuals and organizations to perform a wide range of tasks more efficiently, 
+                            accurately, and at scale. Download them from Software MarketPlaces and App stores.</p>
+                            <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+
+                </div>
+                <div class="work">
+                    <img src="images/work 1.jpg">
+                    <div class="layer">
+                        <h3>Software Creation</h3>
+                        <p>Software enables individuals and organizations to perform a wide range of tasks more efficiently, 
+                            accurately, and at scale. Download them from Software MarketPlaces and App stores.</p>
+                            <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work 2.jpg">
+                    <div class="layer">
+                        <h3>Software Maintenance</h3>
+                        <p>Software enables individuals and organizations to perform a wide range of tasks more efficiently, 
+                            accurately, and at scale. Download them from Software MarketPlaces and App stores.</p>
+                            <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+             </div>
+
+             <a href="#" class="btn">See More</a>
+        </div>
+     </div>
+
+     <!-- -------------------contact------------------------ -->
+
+     <div class="contact">
+        <div class="container">
+            <div class="contact-left-side">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i> ianjenga@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i> +254700455058</p>
+                <div class="social-icons">
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-twitter-square"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <a href="" class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right-side">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form> 
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright © Ian Njenga 2025<i class="fa-solid fa-bolt"></i>.</p>
+        </div>
+     </div>
+
+    <script src="index.js"></script>
+
+
+</body>
+
+</html>
